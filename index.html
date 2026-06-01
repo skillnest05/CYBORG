@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Cyborg - Transcend flesh with next-generation cybernetic enhancements." />
+    <title>Cyborg - Cybernetic Enhancements</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- WebGL Canvas Container -->
+    <div id="webgl-container"></div>
+    
+    <!-- UI Overlay -->
+    <main class="ui-layer">
+      <header class="navbar">
+        <div class="logo">CYBØRG<span class="blink">_</span></div>
+        <div class="hamburger" id="hamburger-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <nav id="nav-menu">
+          <a href="#home" class="nav-link active">CORE</a>
+          <a href="#upgrades" class="nav-link">UPGRADES</a>
+          <a href="#link" class="nav-link">NEURAL LINK</a>
+          <a href="/dashboard.html" class="nav-link">DASHBOARD</a>
+        </nav>
+      </header>
+
+      <!-- Scrollable Sections -->
+      <div id="pages-container">
+        <!-- Home Page -->
+        <section id="home" class="page-section">
+          <div class="hero-content">
+            <h1 class="glitch" data-text="TRANSCEND FLESH">TRANSCEND FLESH</h1>
+            <p class="subtitle">Experience the next evolution of human existence with state-of-the-art cybernetic augmentations. Sync with the singularity.</p>
+            <a href="#upgrades" class="cyborg-btn" style="text-decoration:none; display:inline-block;">
+              <span class="btn-text">INITIALIZE SEQUENCE</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Upgrades Page -->
+        <section id="upgrades" class="page-section">
+          <div class="features">
+            <h2 class="section-title"><span class="highlight">SYSTEM</span> MODULES</h2>
+            <div class="cards">
+              <div class="glass-card">
+                <div class="card-glow"></div>
+                <h3>OPTICAL SENSORS V.4</h3>
+                <p>Thermal, infrared, and ultraviolet spectrum vision capabilities integrated directly into your visual cortex.</p>
+              </div>
+              <div class="glass-card">
+                <div class="card-glow"></div>
+                <h3>NEURAL PROCESSOR</h3>
+                <p>Quantum-level computing power interfacing natively with your brain, granting immediate access to the global mesh.</p>
+              </div>
+              <div class="glass-card">
+                <div class="card-glow"></div>
+                <h3>BIONIC FRAME X-1</h3>
+                <p>Carbon-nanotube reinforced skeletal structures providing unparalleled physical strength, speed, and durability.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Neural Link Page (Contact Form) -->
+        <section id="link" class="page-section">
+          <div class="contact-container">
+            <h2 class="section-title">ESTABLISH <span class="highlight">LINK</span></h2>
+            <p class="subtitle" style="text-align:center; margin: 0 auto 2rem auto;">Input your bio-coordinates to begin the augmentation process.</p>
+            
+            <form id="transmit-form" class="cyber-form">
+              <div class="form-group">
+                <label>DESIGNATION (NAME)</label>
+                <input type="text" required placeholder="e.g. Subject 842" />
+              </div>
+              <div class="form-group">
+                <label>FREQUENCY (COMMS)</label>
+                <input type="number" step="any" required placeholder="Enter transmission frequency (e.g. 104.5)" />
+              </div>
+              <button type="submit" class="cyborg-btn">
+                <span class="btn-text">TRANSMIT DATA</span>
+              </button>
+            </form>
+
+            <div id="transfer-overlay" class="hidden">
+              <div id="progress-container">
+                <div class="progress-label">UPLOADING DATA... <span id="progress-percent">0%</span></div>
+                <div class="progress-bar-bg">
+                  <div id="progress-bar-fill"></div>
+                </div>
+              </div>
+              <div id="success-message" class="hidden">
+                <h2 class="glitch" data-text="TRANSMISSION SUCCESSFUL">TRANSMISSION SUCCESSFUL</h2>
+                <p>Link established. Awaiting cyber-sync.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <div id="page-transition-overlay" style="position:fixed; top:0; left:0; width:100vw; height:100vh; background:black; z-index:9999; pointer-events:none; opacity:0;"></div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
